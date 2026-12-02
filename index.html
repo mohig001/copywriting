@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=40">
+<link rel="stylesheet" href="css/style.css?v=42">
 </head>
 <body class="homepage">
 
@@ -54,17 +54,29 @@
   <section class="services-intro" id="what">
     <div class="wrap fade">
       <div class="writing-box">
-        <h2>I work with purpose-driven entrepreneurs and organisations to write:
-</h2>
-        <ul class="writing-grid">
-          <li>Website copy</li>
-          <li>Newsletters and workshops descriptions</li>
-          <li>Articles and blogs</li>
-          <li>Editing and proofreading</li>
-          <li>Funding applications</li>
-          <li>Creative writing</li>
-        </ul>
-        <p><a class="btn" href="#services">amongst more...</a></p>
+        <div class="writing-copy">
+          <h2>I work with entrepreneurs and organisations who care about building a better future to write:</h2>
+          <ul class="writing-grid">
+            <li>Website copy</li>
+            <li>Newsletters and workshops descriptions</li>
+            <li>Articles and blogs</li>
+            <li>Editing and proofreading</li>
+            <li>Funding applications</li>
+            <li>Creative writing</li>
+          </ul>
+          <p><a class="btn" href="#services">amongst more...</a></p>
+        </div>
+        <div class="writing-belief">
+          <h3>My copywriting superpowers:</h3>
+          <ul class="writing-superpowers">
+            <li>Creative background</li>
+            <li>Curious and critical mind</li>
+            <li>Reliable and organised</li>
+            <li>Versatility in writing style</li>
+            <li>Honest and reflective</li>
+
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -75,19 +87,21 @@
     <div class="steps">
       <div class="step-box step-bg-1">
         <div class="num">01</div>
-        <h3>Gather and understand</h3>
-  <p>I start by getting to know you and your project deeper through conversation and questionnaire. I gather research from a wide range of sources, visualising it through mind maps, drawings, diagrams and collecting word banks - ready to take into the next stage. </p>
+          <h3>Gathering input</h3>
+          <p>I start by getting to know you and your project deeper through conversation and questionnaire. I gather research from articles and the material you provide, visualising it through mind maps, drawings, diagrams and collecting word banks.</p>
       </div>
       <div class="step-arrow sketch-arrow" aria-hidden="true"></div>
       <div class="step-box step-bg-2">
         <div class="num">02</div>
-        <h3>Writing</h3>
-<p>The next step is to find a voice that really fits you and your professional goals. To do this, I start on paper, experimenting with different styles and tones. Once I find something that works, I structure it on a document, threading in all the key concepts and ideas from the previous step. </p>      </div>
+        <h3>Finding YOUR voice</h3>
+        <p>Next I try to find the style and tone that fits you and your goals. I experiment with different voices until we find one that feels good. Then I add in all the key concepts and ideas from the previous step.</p>
+      </div>
       <div class="step-arrow sketch-arrow" aria-hidden="true"></div>
       <div class="step-box step-bg-3">
         <div class="num">03</div>
-        <h3>Delivery</h3>
-<p>After editting, the final text conveys complex ideas in a way that is <strong>simple to understand</strong> but still compelling and full of <strong>personality</strong> - no more generic generated texts! </p>      </div>
+        <h3>Connecting</h3>
+        <p>I don’t believe text needs clever or manipulative tactics to be successful. It needs to tell an easy-to-understand, honest story. That's what builds genuine connection.</p>
+      </div>
     </div>
     </div>
   </section>
@@ -258,12 +272,13 @@
     ["What do you say that no one else says?", "What do you believe that no one else believes?"],
     ["What essence would I need to capture to write as you?"],
     ["What do you care about?"],
+    ["What is your 'why'?"],
     ["What moves you and what do you hope to move in others?"],
     ["What does freedom mean to you?"],
     ["What is the curiosity that connects everything you do?"],
     ["If the aims of your work were achieved, what would the world look like?"],
     ["What bigger societal systems does this problem connect to?"],
-    ["What does vulnerability mean to you?"]
+
   ];
   const qBatchEl = document.getElementById('qBatch');
   const qMoreBtn = document.getElementById('qMore');
