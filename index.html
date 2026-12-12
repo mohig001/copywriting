@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=58">
+<link rel="stylesheet" href="css/style.css?v=65">
 </head>
 <body class="homepage">
 
@@ -19,8 +19,8 @@
       <div class="dropdown" id="servicesDropdown">
         <button class="dd-trigger" id="ddTrigger" aria-expanded="false" aria-haspopup="true">Writing</button>
         <div class="dd-menu" id="ddMenu">
-          <a href="brand-writing.html">For business</a>
-          <a href="creative-writing.html">For pleasure</a>
+          <a href="brand-writing.html">Brand writing</a>
+          <a href="creative-writing.html">Creative writing</a>
           <a href="workshops.html">Workshops</a>
         </div>
       </div>
@@ -43,12 +43,18 @@
         </div>
         <button class="q-more" id="qMore" type="button">Gimme more questions!</button>
       </div>
-      <div class="hero-reveal">
-        <img class="hero-profile" id="heroProfile" src="images/6.webp" alt="Portrait of Miche O'higgins">
-        <p class="q-intro" id="qIntro">Hi I’m Miche - the writer who asks a lot of questions, for when you need words that create change. </p>
-      </div>
-      <a class="explore-arrow" id="exploreArrow" href="#what" aria-label="explore what i do"><span class="sketch-arrow sketch-arrow--down" aria-hidden="true"></span></a>
+      <a class="explore-arrow" id="exploreArrow" href="#introduction" aria-label="Meet Miche"><span class="sketch-arrow sketch-arrow--down" aria-hidden="true"></span></a>
     </div>
+  </section>
+
+  <section class="homepage-intro" id="introduction">
+    <div class="wrap">
+      <p>Hi, I’m Miche - a curious writer who asks a lot of questions.</p>
+      <p>I love working with passionate individuals and organisations who care about people and the planet.</p>
+      <p>I’m here to help translate that passion into the words, so good ideas can take flight in the world.</p>
+    </div>
+    <br>
+    <br>
   </section>
 
   <section class="fade" id="services">
@@ -223,8 +229,8 @@
     ["What moves you and what do you hope to move in others?"],
     ["What does freedom mean to you?"],
     ["What is the curiosity that connects everything you do?"],
-    ["If the aims of your work were achieved, what would the world look like?"],
-    ["What bigger societal systems does this problem connect to?"],
+    ["If the aims of your work were achieved, what would the world around you look like?"],
+    
 
   ];
   const qBatchEl = document.getElementById('qBatch');
@@ -254,10 +260,6 @@
 
   qMoreBtn.addEventListener('click', qNext);
 
-  // delayed intro text + image: fly in from below, questions shift up
-  setTimeout(()=>{
-    document.querySelector('.hero-inner').classList.add('revealed');
-  }, 5000);
 </script>
 </body>
 </html>
