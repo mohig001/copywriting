@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Miche O'higgins — Copywriter and Concept Developer</title>
+<title>Miche O'Higgins </title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=65">
+<link rel="stylesheet" href="css/style.css?v=88">
 </head>
 <body class="homepage">
 
 <header class="nav" id="siteNav">
   <div class="nav-inner">
-    <a class="nav-name" href="#top">Miche O'higgins</a>
+    <a class="nav-name" href="#top"><span class="nav-name-title">Miche O'Higgins</span><span class="nav-name-subtitle">WRITER / RESEARCHER / CREATIVE</span></a>
     <nav class="links" id="navLinks">
       <a href="#top">Home</a>
       <div class="dropdown" id="servicesDropdown">
         <button class="dd-trigger" id="ddTrigger" aria-expanded="false" aria-haspopup="true">Writing</button>
         <div class="dd-menu" id="ddMenu">
-          <a href="brand-writing.html">Brand writing</a>
-          <a href="creative-writing.html">Creative writing</a>
+          <a href="brand-writing.html">Brand and communications</a>
+          <a href="creative-writing.html">Editorial and Creative</a>
           <a href="workshops.html">Workshops</a>
         </div>
       </div>
@@ -38,8 +38,7 @@
     <div class="hero-inner wrap">
       <div class="hero-copy">
         <div class="q-batch" id="qBatch">
-          <p class="q-line">What's something you wish you could say?</p>
-          <p class="q-line">What’s something you haven’t found the right words for yet?</p>
+          <p class="q-line">What conversations would you like to start?</p>
         </div>
         <button class="q-more" id="qMore" type="button">Gimme more questions!</button>
       </div>
@@ -50,8 +49,8 @@
   <section class="homepage-intro" id="introduction">
     <div class="wrap">
       <p>Hi, I’m Miche - a writer who asks a lot of questions.</p>
-      <p>I love working with passionate individuals and organisations who care about people and the planet.</p>
-      <p>I’m here to help translate that passion into words, so good ideas can take flight in the world.</p>
+      <p>I love working with passionate individuals and organisations who care about people, the planet and creativity.</p>
+      <p>I translate that passion into words so good ideas can take flight in the world.</p>
     </div>
     <br>
     <br>
@@ -59,7 +58,7 @@
 
   <section class="fade" id="services">
     <div class="wrap">
-    <h2 style="font-size:2rem;font-weight:500;margin:0 0 40px;">My services</h2>
+    <h2 style="font-size:2rem;font-weight:500;margin:0 0 40px;">What I do</h2>
     <p style="max-width:56ch;"></p>
 
     <div class="service">
@@ -103,11 +102,10 @@
     <div class="wrap">
       <h2 style="font-size:2rem;font-weight:500;margin:0 0 20px;">Hi, I'm Miche!</h2>
       <div class="about-grid">
-        <img class="portrait" src="images/1.webp" alt="Portrait of Miche O'higgins">
+        <img class="portrait" src="images/1.webp" alt="Portrait of Miche O'Higgins">
         <div>
-          <p><em>I am the copywriter for people who want to do more than just sell.<br> For people who share the feeling that we need something else in the world right now, even if we are not sure what that something else is yet. For people who believe we need to try anyway.</em></p>
-          <p>I am an artist, musician and writer, raised in the UK and based in The Netherlands. I care deeply about the ideas we have and believe we need good ideas more than ever to face the many crises we are living through.</p>
-          <p> Writing for me is the vessel that can carry these ideas into the world. I aspire to write words that make people and structures move. That are sticky and contagious and irresistible, so that our ideas can travel and take root outside of ourselves.</p>
+          <p>I am a writer and artist, raised in the UK and based in The Netherlands. I care deeply about the ideas we have and the conditions that enable them because I believe we need creative thinkers more than ever to face the many crises we are living through.</p>
+          <p>Writing for me is the vessel that can carry these ideas into the world. I aspire to write words that make people and structures move. That are sticky and contagious and irresistible, so that our thoughts can travel and take root outside of ourselves.</p>
           <a class="btn" href="#contact">Get in touch here</a>
         </div>
       </div>
@@ -221,17 +219,15 @@
 
   // question batches
   const qBatches = [
+    ["What conversations would you like to start?",],
+    ["Which overlooked perspectives deserve more attention? "],
+    ["What futures would you like to make more tangible? "],
     ["What's something you wish you could say?", "What’s something you haven’t found the right words for yet?"],
-    ["What do you say that no one else says?", "What do you believe that no one else believes?"],
-    ["What essence would I need to capture to write as you?"],
-    ["What do you care about?"],
-    ["What's your 'why'?"],
     ["What moves you and what do you hope to move in others?"],
-    ["What does freedom mean to you?"],
+    ["What does it mean to belong?"],
     ["What is the curiosity that connects everything you do?"],
-    ["If the aims of your work were achieved, what would the world around you look like?"],
-    
-
+    ["What is something that seems ordinary to others but not to you? "],
+  
   ];
   const qBatchEl = document.getElementById('qBatch');
   const qMoreBtn = document.getElementById('qMore');
